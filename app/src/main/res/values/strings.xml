@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_desc">撮影のたびに出る「画面の共有」の確認なしで、画面を撮影します。画面の内容を読み取ったり、操作したりはしません。</string>
+</resources>
